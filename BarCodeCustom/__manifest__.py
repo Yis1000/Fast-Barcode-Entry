@@ -22,7 +22,7 @@ Cómo Funciona
 4. Escanea con tu lector o escribe el código manualmente. El sistema lo asignará al producto al instante.
     """,
     'category': 'Inventory/Inventory',
-    'author': 'Yis1000',
+    'author': 'HIGA',
     'maintainer': 'Yis1000',
     'website': 'https://github.com/Yis1000',
     'license': 'LGPL-3',
@@ -35,3 +35,4 @@ Cómo Funciona
     'application': False,
     'auto_install': False,
 }
+
