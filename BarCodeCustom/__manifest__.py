@@ -23,7 +23,7 @@ Cómo Funciona
     """,
     'category': 'Inventory/Inventory',
     'author': 'HIGA',
-    'maintainer': 'Yis1000',
+    'maintainer': 'HIGA',
     'website': 'https://github.com/Yis1000',
     'license': 'LGPL-3',
     'depends': ['stock'],
@@ -35,4 +35,5 @@ Cómo Funciona
     'application': False,
     'auto_install': False,
 }
+
 
