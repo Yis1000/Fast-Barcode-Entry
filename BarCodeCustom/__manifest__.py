@@ -4,8 +4,8 @@
     'summary': 'Añade y actualiza códigos de barras directamente desde la recepción de mercancía',
     'description': """...""",
     'category': 'Inventory',
-    'author': 'Yis1000',
-    'maintainer': 'Yis1000',
+    'author': 'HIGA',
+    'maintainer': 'HIGA',
     'website': 'https://github.com/Yis1000/Fast-Barcode-Entry',
     'license': 'LGPL-3',
     'depends': ['stock'],
@@ -22,3 +22,4 @@
     'application': False,
     'auto_install': False,
 }
+
