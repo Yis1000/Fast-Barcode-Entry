@@ -4,7 +4,7 @@
     'summary': 'Añade y actualiza códigos de barras directamente desde la recepción de mercancía',
     'description': """...""",
     'category': 'Inventory',
-    'author': 'HIGA',
+    'author': 'Higa Solutions',
     'maintainer': 'HIGA',
     'website': 'https://github.com/Yis1000/Fast-Barcode-Entry',
     'license': 'LGPL-3',
@@ -22,4 +22,5 @@
     'application': False,
     'auto_install': False,
 }
+
 
