@@ -1,6 +1,6 @@
 {
     'name': 'Fast Barcode Entry',
-    'version': '19.0.1.0.0',
+    'version': '20.0.1.0.0',
     'summary': 'Añade y actualiza códigos de barras directamente desde la recepción de mercancía',
     'description': """...""",
     'category': 'Inventory',

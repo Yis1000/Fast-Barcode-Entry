@@ -1,6 +1,6 @@
 # Barcode Entry in Reception (Entrada Rápida de Código de Barras)
 
-![Odoo Version](https://img.shields.io/badge/Odoo-19.0-purple?style=flat-square&logo=odoo)
+![Odoo Version](https://img.shields.io/badge/Odoo-20.0-purple?style=flat-square&logo=odoo)
 ![License](https://img.shields.io/badge/license-LGPL--3-blue?style=flat-square)
 ![Status](https://img.shields.io/badge/status-Stable-green?style=flat-square)
 
@@ -35,7 +35,7 @@ Optimiza tu flujo de trabajo en almacén permitiendo asignar códigos de barras 
 
 ## 📋 Requisitos
 
-- Odoo 19.0 Community o Enterprise.
+- Odoo 20.0 Community o Enterprise.
 - Módulo base `stock` instalado.
 
 ## 🤝 Contribuir
